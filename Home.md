@@ -1,4 +1,4 @@
-Welcome to the Epico wiki!
+Welcome to the Epico wiki !
 
 * [1. Proposal](https://github.com/wdrship/Epico/wiki/1.-Proposal)
 * [2. Stand-up One](https://github.com/wdrship/Epico/wiki/2.-Stand%E2%80%90up-One)
