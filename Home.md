@@ -1,7 +1,7 @@
 Welcome to the Epico wiki!
 
-* [Proposal](https://github.com/wdrship/Epico/wiki/1.-Proposal)
-* [Stand-up One](https://github.com/wdrship/Epico/wiki/2.-Stand-up-One)
-* Stand-up Two
-* Design Process
-* Ethical Considerations
+* [1.Proposal](https://github.com/wdrship/Epico/wiki/1.-Proposal)
+* [2.Stand-up One](https://github.com/wdrship/Epico/wiki/2.-Stand-up-One)
+* 3.Stand-up Two
+* 4.Design Process
+* 5.Ethical Considerations
