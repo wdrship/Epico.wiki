@@ -1,7 +1,7 @@
 # Welcome to the Team Epico Wiki!
-Team Members: Gasbbelage Thisura Lakvin Senarath, Congrong Zhang, Zhe Wang, Zheheng Yang, Guo Cheng
+**Team Members**: Gasbbelage Thisura Lakvin Senarath, Congrong Zhang, Zhe Wang, Zheheng Yang, Guo Cheng
 
-Domain: Building social connections through music.
+**Domain**: Building social connections through music.
 
 
 * [1. Proposal](https://github.com/wdrship/Epico/wiki/1.-Proposal)
